@@ -1,0 +1,79 @@
+[
+    {
+        "id": 1,
+        "titulo": "Primeros pasos con Python",
+        "contenido": "En este post aprendemos los conceptos básicos de Python.",
+        "autor": {
+            "nombre": "Ana Pérez",
+            "bio": "Desarrolladora Python y creadora de contenido.",
+            "especialidad": "General",
+            "redes_sociales": []
+        },
+        "tags": [
+            "Python",
+            "Programación"
+        ],
+        "estado": "publicado"
+    },
+    {
+        "id": 2,
+        "titulo": "Introducción a Django",
+        "contenido": "Django nos permite crear aplicaciones web con Python.",
+        "autor": {
+            "nombre": "Ana Pérez",
+            "bio": "Desarrolladora Python y creadora de contenido.",
+            "especialidad": "General",
+            "redes_sociales": []
+        },
+        "tags": [
+            "Django",
+            "Web"
+        ],
+        "estado": "borrador"
+    },
+    {
+        "id": 3,
+        "titulo": "",
+        "contenido": "",
+        "autor": {
+            "nombre": "Ana Pérez",
+            "bio": "Desarrolladora Python y creadora de contenido.",
+            "especialidad": "General",
+            "redes_sociales": []
+        },
+        "tags": [],
+        "estado": "publicado"
+    },
+    {
+        "id": 4,
+        "titulo": "Test Andres",
+        "contenido": "Es un post de pruebas para validar como graba.",
+        "autor": {
+            "nombre": "Andres Lovos",
+            "bio": "Advpl, C, Python",
+            "especialidad": "General",
+            "redes_sociales": []
+        },
+        "tags": [
+            "advpl",
+            "c",
+            "python"
+        ],
+        "estado": "Publicado"
+    },
+    {
+        "id": 5,
+        "titulo": "test 2",
+        "contenido": "test 2",
+        "autor": {
+            "nombre": "Andres",
+            "bio": "test",
+            "especialidad": "General",
+            "redes_sociales": []
+        },
+        "tags": [
+            "test"
+        ],
+        "estado": "borrador"
+    }
+]
