@@ -1,0 +1,13 @@
+andresproto@MacBook-Pro-de-Andres Python % cd modulo1_python
+andresproto@MacBook-Pro-de-Andres modulo1_python % cd pre_entrega
+andresproto@MacBook-Pro-de-Andres pre_entrega % python3 -m venv venv     
+andresproto@MacBook-Pro-de-Andres pre_entrega % source venv/bin/activate 
+(venv) andresproto@MacBook-Pro-de-Andres pre_entrega % python3 evidencia_post.py
+--- REPORTE DE SISTEMA ---
+Post: Mi primer post en Python.
+Autor: Andres Lovos
+Estado: Entorno configurado correctamente.
+--------------------------
+(venv) andresproto@MacBook-Pro-de-Andres pre_entrega % ls
+evidencia_post.py       venv
+(venv) andresproto@MacBook-Pro-de-Andres pre_entrega % 

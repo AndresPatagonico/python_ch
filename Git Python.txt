@@ -1,0 +1,7 @@
+https://github.com/nicolasss1993/comision-93355
+
+git remote add origin https://github.com/nicolasss1993/comision-93355.git
+
+git remote -v
+
+git pull origin main --allow-unrelated-histories
