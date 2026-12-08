@@ -39,10 +39,10 @@ pre_entrega/
 
 ### Cómo ejecutar el proyecto localmente
 # Clonar el repositorio:
-git clone [https://github.com/AndresPatagonico/python_m8.git](https://github.com/AndresPatagonico/python_m8.git)
+git clone [https://github.com/AndresPatagonico/python_ch.git](https://github.com/AndresPatagonico/python_ch.git)
 
 # Entrar a la carpeta de la entrega:
-cd python_m8/pre_entrega
+cd python_ch/modulo8/pre_entrega
 
 # Crear y activar el entorno virtual:
 python -m venv venv
