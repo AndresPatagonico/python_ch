@@ -1,0 +1,30 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>{% block title %}Mi Blog Django{% endblock %}</title>
+        <link rel="stylesheet" href="{% static 'posts/css/estilos.css' %}">
+    </head>
+    <body>
+        <header class="site-header">
+            <div class="logo">
+                <h1>Mi Blog Django</h1>
+            </div>
+            <nav class="site-nav">
+                <a href="{% url 'inicio' %}">Inicio</a>
+                <a href="{% url 'acerca' %}">Acerca de</a>
+            </nav>
+        </header>
+
+        <main class="content-container">
+            {% block content %}
+            {% endblock %}
+        </main>
+
+        <footer class="site-footer">
+            <p>&copy; 2026 Mi Blog Personal - Creado con Django</p>
+        </footer>
+    </body>
+</html>
