@@ -1,0 +1,28 @@
+<!-- TODO: Carga la librería de archivos estáticos aquí -->
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %} Mi Blog Django {% endblock %} </title>
+    <!-- TODO: Enlaza el archivo CSS ubicado en 'posts/css/style.css' usando la etiqueta static -->
+    <link rel="stylesheet" href="{% static 'posts/css/style.css' %}">
+</head>
+<body>
+    <header>
+        <h1>Bienvenidos a mi Blog</h1>
+    </header>
+
+    <main>
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Mi Blog Django</p>
+    </footer>
+
+    <!-- TODO: Enlaza el archivo JS ubicado en 'posts/js/main.js' usando la etiqueta static -->
+    <script src="{% static 'posts/js/main.js' %}"></script>
+</body>
+</html>
