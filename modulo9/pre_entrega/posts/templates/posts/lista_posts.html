@@ -1,0 +1,22 @@
+{% extends 'posts/base.html' %}
+
+{% block title %}Publicaciones | Mi Blog{% endblock %}
+
+{% block content %}
+    <section class="posts-section">
+        <h2>Publicaciones del Blog</h2>
+
+        {% for post in posts %}
+            <article class="post-card">
+                <h3>{{ post.titulo }}</h3>
+                <p class="post-meta">
+                    Por <strong>{{ post.autor }}</strong> · {{ post.fecha_creacion|date:"d/m/Y H:i" }} · <span class="badge">{{ post.get_estado_display }}</span>
+                </p>
+                <p class="post-content">{{ post.contenido }}</p>
+            </article>
+        {% empty %}
+            <p>Todavía no hay publicaciones disponibles.</p>
+        {% endfor %}
+    </section>
+{% endblock %}
+
