@@ -1,4 +1,4 @@
-# Blog Django - Preentrega Módulo 8
+# Blog Django - Preentrega Módulo 9
 
 Este proyecto es una aplicación web desarrollada con Django como parte del entrenamiento en desarrollo web. En esta entrega se implementa la arquitectura base del sitio utilizando vistas basadas en funciones (FBVs), herencia de plantillas HTML y archivos estáticos estilizados con CSS personalizado en modo oscuro.
 
