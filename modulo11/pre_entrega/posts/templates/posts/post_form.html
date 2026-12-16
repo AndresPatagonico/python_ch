@@ -1,0 +1,19 @@
+{% extends 'posts/base.html' %}
+
+{% block title %}{{ titulo_pagina }} | Mi Blog{% endblock %}
+
+{% block content %}
+    <section class="form-section">
+        <h2>{{ titulo_pagina }}</h2>
+
+        <form method="post" enctype="multipart/form-data" class="styled-form">
+            {% csrf_token %}
+            {{ form.as_p }}
+
+            <div class="form-actions">
+                <button type="submit" class="btn btn-primary">{{ texto_boton }}</button>
+                <a href="{% url 'lista_posts' %}" class="btn btn-secondary">Cancelar</a>
+            </div>
+        </form>
+    </section>
+{% endblock %}

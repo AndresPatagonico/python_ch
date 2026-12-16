@@ -1,0 +1,21 @@
+{% extends 'posts/base.html' %}
+
+{% block title %}Editar Perfil | Mi Blog{% endblock %}
+
+{% block content %}
+    <section class="form-section">
+        <h2>Editar Perfil</h2>
+
+        <form method="post" enctype="multipart/form-data" class="styled-form">
+            {% csrf_token %}
+            {{ user_form.as_p }}
+            {{ perfil_form.as_p }}
+
+            <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Guardar Cambios</button>
+                <a href="{% url 'perfil' %}" class="btn btn-secondary">Cancelar</a>
+            </div>
+        </form>
+    </section>
+{% endblock %}
+

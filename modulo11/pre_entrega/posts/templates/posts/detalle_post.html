@@ -1,0 +1,27 @@
+{% extends 'posts/base.html' %}
+
+{% block title %}{{ post.titulo }} | Mi Blog{% endblock %}
+
+{% block content %}
+    <article class="post-detail">
+        <h2>{{ post.titulo }}</h2>
+        <p class="post-meta">
+            Por <strong>{{ post.autor }}</strong> · {{ post.fecha_creacion|date:"d/m/Y H:i" }} · <span class="badge">{{ post.get_estado_display }}</span>
+        </p>
+
+        {% if post.imagen %}
+            <div class="post-image-wrapper">
+                <img src="{{ post.imagen.url }}" alt="{{ post.titulo }}" class="post-detail-img">
+            </div>
+        {% endif %}
+
+        <div class="post-content">{{ post.contenido }}</div>
+
+        <div class="post-actions detail-actions">
+            <a href="{% url 'lista_posts' %}" class="btn btn-secondary">&larr; Volver al listado</a>
+            <a href="{% url 'editar_post' post.pk %}" class="btn btn-edit">Editar</a>
+            <a href="{% url 'eliminar_post' post.pk %}" class="btn btn-danger">Eliminar</a>
+        </div>
+    </article>
+{% endblock %}
+

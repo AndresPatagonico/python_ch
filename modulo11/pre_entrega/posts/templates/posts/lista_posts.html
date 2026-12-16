@@ -1,0 +1,33 @@
+{% extends 'posts/base.html' %}
+
+{% block title %}Publicaciones | Mi Blog{% endblock %}
+
+{% block content %}
+    <section class="posts-section">
+        <div class="section-header">
+            <h2>Publicaciones del Blog</h2>
+            <a href="{% url 'crear_post' %}" class="btn btn-primary">+ Crear Post</a>
+        </div>
+
+        {% for post in posts %}
+            <article class="post-card">
+                {% if post.imagen %}
+                    <img src="{{ post.imagen.url }}" alt="{{ post.titulo }}" class="post-thumb">
+                {% endif %}
+                <h3><a href="{% url 'detalle_post' post.pk %}" class="post-title-link">{{ post.titulo }}</a></h3>
+                <p class="post-meta">
+                    Por <strong>{{ post.autor }}</strong> · {{ post.fecha_creacion|date:"d/m/Y H:i" }} · <span class="badge">{{ post.get_estado_display }}</span>
+                </p>
+                <p class="post-content">{{ post.contenido|truncatewords:30 }}</p>
+                <div class="post-actions">
+                    <a href="{% url 'detalle_post' post.pk %}" class="btn btn-secondary">Ver detalle</a>
+                    <a href="{% url 'editar_post' post.pk %}" class="btn btn-edit">Editar</a>
+                    <a href="{% url 'eliminar_post' post.pk %}" class="btn btn-danger">Eliminar</a>
+                </div>
+            </article>
+        {% empty %}
+            <p>Todavía no hay publicaciones disponibles.</p>
+        {% endfor %}
+    </section>
+{% endblock %}
+

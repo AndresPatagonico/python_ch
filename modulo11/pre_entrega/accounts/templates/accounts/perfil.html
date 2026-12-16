@@ -1,0 +1,33 @@
+{% extends 'posts/base.html' %}
+
+{% block title %}Mi Perfil | Mi Blog{% endblock %}
+
+{% block content %}
+    <section class="profile-section">
+        <div class="section-header">
+            <h2>Mi Perfil</h2>
+            <a href="{% url 'editar_perfil' %}" class="btn btn-primary">Editar Perfil</a>
+        </div>
+
+        <div class="post-card profile-card">
+            {% if perfil.avatar %}
+                <img src="{{ perfil.avatar.url }}" alt="Avatar de {{ user.username }}" class="profile-avatar">
+            {% else %}
+                <div class="profile-avatar-placeholder">Sin avatar</div>
+            {% endif %}
+
+            <div class="profile-info">
+                <h3>{{ user.username }}</h3>
+                {% if user.first_name or user.last_name %}
+                    <p><strong>Nombre:</strong> {{ user.first_name }} {{ user.last_name }}</p>
+                {% endif %}
+                <p><strong>Email:</strong> {{ user.email|default:"No especificado" }}</p>
+                <p><strong>Biografía:</strong> {{ perfil.biografia|default:"Todavía no agregaste una biografía." }}</p>
+                {% if perfil.link_web %}
+                    <p><strong>Sitio Web:</strong> <a href="{{ perfil.link_web }}" target="_blank" class="post-title-link">{{ perfil.link_web }}</a></p>
+                {% endif %}
+            </div>
+        </div>
+    </section>
+{% endblock %}
+
